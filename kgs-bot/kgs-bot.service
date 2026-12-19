@@ -1,0 +1,22 @@
+[Unit]
+Description=kgs Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=kgs
+Group=kgs
+WorkingDirectory=/opt/kgs-bot
+ExecStart=/opt/kgs-bot/venv/bin/python main.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+# Базовое усиление безопасности
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/kgs-bot
+
+[Install]
+WantedBy=multi-user.target

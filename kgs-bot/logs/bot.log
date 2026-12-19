@@ -1,0 +1,112 @@
+2026-12-19 12:02:02,906 | INFO     | database | База данных готова: C:\Users\FREAK\kgss\kgs-bot\data\kgs.db
+2026-12-19 12:02:03,572 | INFO     | kgs | Бот запущен: @WQEFEWFERG_BOT (id=9034266026)
+2026-12-19 12:02:03,573 | WARNING  | kgs | BOT_USERNAME в .env (kgs_bot) не совпадает с реальным (WQEFEWFERG_BOT)
+2026-12-19 12:02:03,692 | INFO     | aiogram.dispatcher | Start polling
+2026-12-19 12:02:03,817 | INFO     | aiogram.dispatcher | Run polling for bot @WQEFEWFERG_BOT id=9034266026 - 'REERGREGRG'
+2026-12-19 12:02:14,583 | INFO     | aiogram.event | Update id=787245493 is handled. Duration 483 ms by bot id=9034266026
+2026-12-19 12:02:22,703 | INFO     | aiogram.event | Update id=787245494 is handled. Duration 437 ms by bot id=9034266026
+2026-12-19 12:02:28,524 | INFO     | aiogram.event | Update id=787245495 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:02:32,982 | INFO     | aiogram.event | Update id=787245496 is handled. Duration 125 ms by bot id=9034266026
+2026-12-19 12:02:37,431 | INFO     | aiogram.event | Update id=787245497 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:02:42,435 | INFO     | aiogram.event | Update id=787245498 is handled. Duration 297 ms by bot id=9034266026
+2026-12-19 12:02:43,989 | INFO     | aiogram.event | Update id=787245499 is handled. Duration 296 ms by bot id=9034266026
+2026-12-19 12:02:54,955 | INFO     | aiogram.event | Update id=787245500 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:03:04,794 | INFO     | aiogram.event | Update id=787245501 is handled. Duration 141 ms by bot id=9034266026
+2026-12-19 12:03:20,577 | INFO     | aiogram.event | Update id=787245502 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:03:36,545 | INFO     | aiogram.event | Update id=787245503 is handled. Duration 282 ms by bot id=9034266026
+2026-12-19 12:05:44,836 | INFO     | aiogram.event | Update id=787245504 is handled. Duration 281 ms by bot id=9034266026
+2026-12-19 12:05:53,859 | INFO     | aiogram.event | Update id=787245505 is handled. Duration 452 ms by bot id=9034266026
+2026-12-19 12:05:57,574 | INFO     | aiogram.event | Update id=787245506 is handled. Duration 125 ms by bot id=9034266026
+2026-12-19 12:05:59,985 | INFO     | aiogram.event | Update id=787245507 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:12:20,870 | INFO     | aiogram.event | Update id=787245508 is handled. Duration 140 ms by bot id=9034266026
+2026-12-19 12:12:30,034 | INFO     | aiogram.event | Update id=787245509 is handled. Duration 203 ms by bot id=9034266026
+2026-12-19 12:12:42,775 | INFO     | aiogram.event | Update id=787245510 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:12:53,219 | INFO     | handlers.admin | Создан ресурс #1 (Основной чат)
+2026-12-19 12:12:53,534 | INFO     | aiogram.event | Update id=787245511 is handled. Duration 328 ms by bot id=9034266026
+2026-12-19 12:13:00,584 | INFO     | aiogram.event | Update id=787245512 is handled. Duration 296 ms by bot id=9034266026
+2026-12-19 12:13:02,326 | INFO     | aiogram.event | Update id=787245513 is handled. Duration 313 ms by bot id=9034266026
+2026-12-19 12:13:03,946 | INFO     | aiogram.event | Update id=787245514 is handled. Duration 281 ms by bot id=9034266026
+2026-12-19 12:13:06,998 | INFO     | aiogram.event | Update id=787245515 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:13:09,266 | ERROR    | handlers.user | Не удалось создать инвайт-ссылку для ресурса #1 (chat_id=5623841602): Telegram server says - Bad Request: chat not found. Проверьте, что бот добавлен в чат/канал администратором с правом «Приглашать пользователей», и что chat_id указан верно.
+2026-12-19 12:13:09,593 | INFO     | aiogram.event | Update id=787245516 is handled. Duration 687 ms by bot id=9034266026
+2026-12-19 12:13:29,732 | INFO     | aiogram.event | Update id=787245517 is handled. Duration 297 ms by bot id=9034266026
+2026-12-19 12:13:41,877 | INFO     | aiogram.event | Update id=787245518 is handled. Duration 296 ms by bot id=9034266026
+2026-12-19 12:13:47,814 | INFO     | aiogram.event | Update id=787245519 is not handled. Duration 0 ms by bot id=9034266026
+2026-12-19 12:13:51,749 | INFO     | aiogram.event | Update id=787245520 is handled. Duration 485 ms by bot id=9034266026
+2026-12-19 12:13:54,027 | ERROR    | handlers.user | Не удалось создать инвайт-ссылку для ресурса #1 (chat_id=5623841602): Telegram server says - Bad Request: chat not found. Проверьте, что бот добавлен в чат/канал администратором с правом «Приглашать пользователей», и что chat_id указан верно.
+2026-12-19 12:13:54,184 | INFO     | aiogram.event | Update id=787245521 is handled. Duration 483 ms by bot id=9034266026
+2026-12-19 12:13:57,994 | ERROR    | handlers.user | Не удалось создать инвайт-ссылку для ресурса #1 (chat_id=5623841602): Telegram server says - Bad Request: chat not found. Проверьте, что бот добавлен в чат/канал администратором с правом «Приглашать пользователей», и что chat_id указан верно.
+2026-12-19 12:13:58,147 | INFO     | aiogram.event | Update id=787245522 is handled. Duration 437 ms by bot id=9034266026
+2026-12-19 12:14:02,408 | ERROR    | handlers.user | Не удалось создать инвайт-ссылку для ресурса #1 (chat_id=5623841602): Telegram server says - Bad Request: chat not found. Проверьте, что бот добавлен в чат/канал администратором с правом «Приглашать пользователей», и что chat_id указан верно.
+2026-12-19 12:14:02,564 | INFO     | aiogram.event | Update id=787245523 is handled. Duration 453 ms by bot id=9034266026
+2026-12-19 12:14:04,610 | INFO     | aiogram.event | Update id=787245524 is handled. Duration 468 ms by bot id=9034266026
+2026-12-19 12:14:06,908 | INFO     | aiogram.event | Update id=787245525 is handled. Duration 500 ms by bot id=9034266026
+2026-12-19 12:14:07,398 | INFO     | aiogram.event | Update id=787245526 is handled. Duration 233 ms by bot id=9034266026
+2026-12-19 12:14:08,382 | INFO     | aiogram.event | Update id=787245527 is handled. Duration 483 ms by bot id=9034266026
+2026-12-19 12:14:09,803 | INFO     | aiogram.event | Update id=787245528 is not handled. Duration 0 ms by bot id=9034266026
+2026-12-19 12:14:10,774 | INFO     | aiogram.event | Update id=787245529 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:14:13,656 | INFO     | aiogram.event | Update id=787245530 is handled. Duration 157 ms by bot id=9034266026
+2026-12-19 12:14:15,910 | INFO     | aiogram.event | Update id=787245531 is handled. Duration 468 ms by bot id=9034266026
+2026-12-19 12:14:20,411 | INFO     | aiogram.event | Update id=787245532 is handled. Duration 266 ms by bot id=9034266026
+2026-12-19 12:14:22,583 | INFO     | aiogram.event | Update id=787245533 is handled. Duration 296 ms by bot id=9034266026
+2026-12-19 12:14:28,675 | INFO     | aiogram.event | Update id=787245534 is not handled. Duration 14 ms by bot id=9034266026
+2026-12-19 12:14:29,300 | INFO     | aiogram.event | Update id=787245535 is handled. Duration 264 ms by bot id=9034266026
+2026-12-19 12:14:31,324 | INFO     | aiogram.event | Update id=787245536 is not handled. Duration 0 ms by bot id=9034266026
+2026-12-19 12:14:32,057 | INFO     | aiogram.event | Update id=787245537 is not handled. Duration 0 ms by bot id=9034266026
+2026-12-19 12:14:32,500 | INFO     | aiogram.event | Update id=787245538 is handled. Duration 14 ms by bot id=9034266026
+2026-12-19 12:14:32,848 | INFO     | aiogram.event | Update id=787245539 is not handled. Duration 0 ms by bot id=9034266026
+2026-12-19 12:14:33,014 | INFO     | aiogram.event | Update id=787245540 is handled. Duration 0 ms by bot id=9034266026
+2026-12-19 12:14:33,176 | INFO     | aiogram.event | Update id=787245541 is handled. Duration 0 ms by bot id=9034266026
+2026-12-19 12:14:33,339 | INFO     | aiogram.event | Update id=787245542 is handled. Duration 0 ms by bot id=9034266026
+2026-12-19 12:15:01,105 | INFO     | aiogram.event | Update id=787245543 is handled. Duration 312 ms by bot id=9034266026
+2026-12-19 12:15:07,710 | INFO     | aiogram.event | Update id=787245544 is handled. Duration 171 ms by bot id=9034266026
+2026-12-19 12:15:09,741 | INFO     | handlers.user | Выдана ссылка user=917935087 resource=1 type=telegram_invite
+2026-12-19 12:15:09,743 | INFO     | aiogram.event | Update id=787245545 is handled. Duration 452 ms by bot id=9034266026
+2026-12-19 12:15:20,179 | INFO     | handlers.user | Выдана ссылка user=917935087 resource=1 type=telegram_invite
+2026-12-19 12:15:20,180 | INFO     | aiogram.event | Update id=787245546 is handled. Duration 625 ms by bot id=9034266026
+2026-12-19 12:16:46,468 | INFO     | aiogram.event | Update id=787245547 is handled. Duration 172 ms by bot id=9034266026
+2026-12-19 12:16:48,477 | INFO     | handlers.user | Выдана ссылка user=8837908582 resource=1 type=telegram_invite
+2026-12-19 12:16:48,480 | INFO     | aiogram.event | Update id=787245548 is handled. Duration 437 ms by bot id=9034266026
+2026-12-19 12:16:52,328 | INFO     | aiogram.event | Update id=787245549 is handled. Duration 156 ms by bot id=9034266026
+2026-12-19 12:27:34,893 | INFO     | database | База данных готова: C:\Users\FREAK\kgss\kgs-bot\data\kgs.db
+2026-12-19 12:27:37,404 | INFO     | kgs | Бот запущен: @Hdhehdhhdhdhdhdhdhgr_bot (id=9202733370)
+2026-12-19 12:27:37,405 | WARNING  | kgs | BOT_USERNAME в .env (kgs_bot) не совпадает с реальным (Hdhehdhhdhdhdhdhdhgr_bot)
+2026-12-19 12:27:37,525 | INFO     | aiogram.dispatcher | Start polling
+2026-12-19 12:27:37,636 | INFO     | aiogram.dispatcher | Run polling for bot @Hdhehdhhdhdhdhdhdhgr_bot id=9202733370 - 'KGS test'
+2026-12-19 12:27:54,017 | INFO     | aiogram.event | Update id=329105829 is handled. Duration 421 ms by bot id=9202733370
+2026-12-19 12:29:25,042 | INFO     | aiogram.event | Update id=329105830 is not handled. Duration 0 ms by bot id=9202733370
+2026-12-19 12:29:50,513 | INFO     | aiogram.event | Update id=329105831 is handled. Duration 264 ms by bot id=9202733370
+2026-12-19 12:30:09,452 | ERROR    | handlers.user | Не удалось создать инвайт-ссылку для ресурса #1 (chat_id=-1005623841602): Telegram server says - Bad Request: chat not found. Проверьте, что бот добавлен в чат/канал администратором с правом «Приглашать пользователей», и что chat_id указан верно.
+2026-12-19 12:30:09,984 | INFO     | aiogram.event | Update id=329105832 is handled. Duration 1015 ms by bot id=9202733370
+2026-12-19 12:30:19,345 | INFO     | aiogram.event | Update id=329105833 is handled. Duration 781 ms by bot id=9202733370
+2026-12-19 12:30:30,008 | INFO     | aiogram.event | Update id=329105834 is handled. Duration 264 ms by bot id=9202733370
+2026-12-19 12:30:39,093 | INFO     | aiogram.event | Update id=329105835 is handled. Duration 500 ms by bot id=9202733370
+2026-12-19 12:30:40,938 | INFO     | aiogram.event | Update id=329105836 is handled. Duration 547 ms by bot id=9202733370
+2026-12-19 12:30:48,120 | INFO     | aiogram.event | Update id=329105837 is handled. Duration 485 ms by bot id=9202733370
+2026-12-19 12:33:30,851 | INFO     | aiogram.event | Update id=329105838 is handled. Duration 531 ms by bot id=9202733370
+2026-12-19 12:33:39,425 | INFO     | aiogram.event | Update id=329105839 is handled. Duration 483 ms by bot id=9202733370
+2026-12-19 12:33:42,845 | INFO     | aiogram.event | Update id=329105840 is handled. Duration 547 ms by bot id=9202733370
+2026-12-19 12:33:44,947 | INFO     | aiogram.event | Update id=329105841 is handled. Duration 485 ms by bot id=9202733370
+2026-12-19 12:33:49,009 | INFO     | aiogram.event | Update id=329105842 is handled. Duration 500 ms by bot id=9202733370
+2026-12-19 12:33:58,825 | INFO     | aiogram.event | Update id=329105843 is handled. Duration 266 ms by bot id=9202733370
+2026-12-19 12:34:09,614 | INFO     | aiogram.event | Update id=329105844 is handled. Duration 265 ms by bot id=9202733370
+2026-12-19 12:34:19,096 | INFO     | aiogram.event | Update id=329105845 is handled. Duration 266 ms by bot id=9202733370
+2026-12-19 12:34:24,043 | INFO     | aiogram.event | Update id=329105846 is handled. Duration 485 ms by bot id=9202733370
+2026-12-19 12:34:27,608 | INFO     | aiogram.event | Update id=329105847 is handled. Duration 500 ms by bot id=9202733370
+2026-12-19 12:34:31,702 | INFO     | aiogram.event | Update id=329105848 is handled. Duration 485 ms by bot id=9202733370
+2026-12-19 12:34:33,540 | INFO     | aiogram.event | Update id=329105849 is handled. Duration 532 ms by bot id=9202733370
+2026-12-19 12:34:36,830 | INFO     | aiogram.event | Update id=329105850 is handled. Duration 514 ms by bot id=9202733370
+2026-12-19 12:34:41,280 | INFO     | aiogram.event | Update id=329105851 is handled. Duration 282 ms by bot id=9202733370
+2026-12-19 12:34:43,860 | INFO     | handlers.user | Выдана ссылка user=8837908582 resource=1 type=telegram_invite
+2026-12-19 12:34:43,862 | INFO     | aiogram.event | Update id=329105852 is handled. Duration 1093 ms by bot id=9202733370
+2026-12-19 12:35:21,896 | INFO     | aiogram.event | Update id=329105853 is handled. Duration 781 ms by bot id=9202733370
+2026-12-19 12:35:29,938 | INFO     | aiogram.event | Update id=329105854 is handled. Duration 797 ms by bot id=9202733370
+2026-12-19 12:35:35,629 | INFO     | handlers.user | Выдана ссылка user=8628015822 resource=1 type=telegram_invite
+2026-12-19 12:35:35,631 | INFO     | aiogram.event | Update id=329105855 is handled. Duration 780 ms by bot id=9202733370
+2026-12-19 12:36:29,501 | INFO     | aiogram.event | Update id=329105856 is handled. Duration 264 ms by bot id=9202733370
+2026-12-19 12:36:31,636 | INFO     | aiogram.event | Update id=329105857 is handled. Duration 561 ms by bot id=9202733370
+2026-12-19 12:36:34,112 | INFO     | aiogram.event | Update id=329105858 is handled. Duration 500 ms by bot id=9202733370
+2026-12-19 12:36:43,748 | INFO     | aiogram.event | Update id=329105859 is handled. Duration 265 ms by bot id=9202733370
+2026-12-19 12:36:51,928 | INFO     | aiogram.event | Update id=329105860 is handled. Duration 639 ms by bot id=9202733370
+2026-12-19 12:39:32,698 | INFO     | aiogram.event | Update id=329105861 is handled. Duration 485 ms by bot id=9202733370
+2026-12-19 12:39:38,937 | INFO     | aiogram.event | Update id=329105862 is handled. Duration 531 ms by bot id=9202733370
